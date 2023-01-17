@@ -1,4 +1,4 @@
-* # Project 1 - Network Redundancy
+# Project 1 - Network Redundancy
 
 ## IP Address Configuration
 ### fw01
