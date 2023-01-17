@@ -1,4 +1,4 @@
 # Project 1 - Network Redundancy
 
-## Configure VYos1 and VYos2
+## Configure vyos1 and vyos2
 
