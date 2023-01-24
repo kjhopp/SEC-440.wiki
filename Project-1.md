@@ -2,15 +2,15 @@
 
 ## IP Address Configuration
 ### fw01
-* **WAN/24** -- 10.0.17.114
-* **DMZ/29** -- 172.16.50.2
-* **LAN/24** -- 172.16.150.2
+> **WAN/24** -- 10.0.17.114  
+> **DMZ/29** -- 172.16.50.2  
+> **LAN/24** -- 172.16.150.2  
 ### web01
-* **DMZ/29** -- 172.16.50.3
+> **DMZ/29** -- 172.16.50.3  
 ### log01
-* **DMZ/29** -- 172.16.50.5
+> **DMZ/29** -- 172.16.50.5  
 ### rw01
-* **WAN/24** -- 10.0.17.14
+> **WAN/24** -- 10.0.17.14  
 UPDATE
 
 ## Architecture
@@ -43,6 +43,21 @@ UPDATE
 * this should look like:  
  ![image](https://user-images.githubusercontent.com/56058382/212972362-95036d16-89ba-4887-a317-026a880cbb0d.png)  
 * now web01 should be able to ping by IP but not hostname
+
+## Getting Access to web01
+* We do not have the root password for this CentOS machine and we will reset it by changing the root password from single user mode
+* Reboot the machine and when it gets to this screen press **E**  
+![image](https://user-images.githubusercontent.com/56058382/214338863-441b3e57-367b-44b5-9dac-7ec507685cc5.png)  
+* Change the file from saying `rhgb quiet` to `init=/bin/bash`  
+![image](https://user-images.githubusercontent.com/56058382/214339367-96bcf69b-514b-4577-b6d0-9d497b9065fe.png)  
+* Press ctrl+x to exit and it will open with bash
+* Check status of root partition by running: `mount | grep root`
+* Change the root partition to all read-write permission so we can change the root password: `mount -o remount,rw /`
+* See if root partition is mounted with read-write permission mode: `mount | grep root`
+* Change root password with: `passwd root`
+* Then we need to relabel the SELinux context: `touch /.autorelabel`
+* Reboot: `touch /.autorelabel`
+
 
 
 
