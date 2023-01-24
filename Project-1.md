@@ -60,6 +60,18 @@ UPDATE
 * Then we need to relabel the SELinux context: `touch /.autorelabel`
 * Reboot: `touch /.autorelabel`
 
+## Setting Up VRRP
+* Minimal Configuration  
+> **eth1**  
+> `set high-availability vrrp group Foo vrid 10 `  
+> `set high-availability vrrp group Foo interface eth0`  
+> `set high-availability vrrp group Foo address 10.0.17.100`  
+> **eth2**   
+> `set high-availability vrrp group Foo vrid 10`  
+> `set high-availability vrrp group Foo interface eth1`  
+> `set high-availability vrrp group Foo address 10.0.6.1`  
+* Set Priority -- higher for master and lower for other
+> `set high-availability vrrp group Foo priority 200`
 
 
 
