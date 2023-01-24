@@ -1,16 +1,18 @@
 # Project 1 - Network Redundancy
 
 ## IP Address Configuration
-### fw01
-> **WAN/24** -- 10.0.17.114  
-> **DMZ/29** -- 172.16.50.2  
-> **LAN/24** -- 172.16.150.2  
+### vyos1
+> **eth0 WAN** -- 10.0.17.22/24  
+> **eth1 LAN** -- 10.0.5.2/24
+### vyos2
+> **eth0 WAN** -- 10.0.17.82/24  
+> **eth1 LAN** -- 10.0.5.3/24
 ### web01
-> **DMZ/29** -- 172.16.50.3  
-### log01
-> **DMZ/29** -- 172.16.50.5  
-### rw01
-> **WAN/24** -- 10.0.17.14  
+> **LAN** -- 10.0.5.100/24  
+### xubuntu-wan
+> **WAN** -- 10.0.17.52  
+## xubuntu-lan
+> **LAN** -- 10.0.5.6
 UPDATE
 
 ## Architecture
