@@ -61,6 +61,8 @@
 ## Port Forwarding on vyos for web01 HTTP
 
 
+## SSH Port Forwarding on Web01
+
 ## Configuring xubuntu-wan and xubuntu-lan
 
 ## 2FA
@@ -88,6 +90,26 @@
 > `set high-availability vrrp group A vrid 100`  
 
 **Important command to know: `run show vrrp`**
+
+* Now we will set up VRRP for the WAN on vyos1 and vyos2
+
+**vyos1**
+
+> `set high-availability vrrp group B hello-source-address 10.0.17.22`  
+> `set high-availability vrrp group B interface eth0`  
+> `set high-availability vrrp group B peer-address 10.0.17.82`  
+> `set high-availability vrrp group B priority 25`  
+> `set high-availability vrrp group B address 10.0.17.112/24`  
+> `set high-availability vrrp group B vrid 101`  
+
+**vyos2**  
+
+> `set high-availability vrrp group B hello-source-address 10.0.17.82`  
+> `set high-availability vrrp group B interface eth0`  
+> `set high-availability vrrp group B peer-address 10.0.17.22`  
+> `set high-availability vrrp group B priority 25`  
+> `set high-availability vrrp group B address 10.0.17.112/24`  
+> `set high-availability vrrp group B vrid 101`  
 
 ## Sources
 Put sources here
