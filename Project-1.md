@@ -112,7 +112,9 @@
 > `set high-availability vrrp group B vrid 101`  
 
 ## Configurations
-> Configuration for Project 1
+> [Configuration for Project 1](https://github.com/kjhopp/SEC-440/blob/main/Project1Configuration.txt)
+
+## Reflection & Troubleshooting
 
 ## Sources
 Put sources here
