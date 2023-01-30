@@ -74,8 +74,6 @@ set nat destination rule 20 inbound-interface eth0
 set nat destination rule 20 protocol tcp
 set nat destination rule 20 translation address 10.0.5.100
 
-## Configuring xubuntu-wan and xubuntu-lan
-
 ## 2FA for SSH into web01
 > `sudo yum install google-authenticator`  
 > `sudo google-authenticator`  
@@ -136,14 +134,15 @@ set nat destination rule 20 translation address 10.0.5.100
 ![image](https://user-images.githubusercontent.com/56058382/215527816-17a10c5e-9dc9-454e-b2fe-9ce4aa5b8c16.png)  
 ![image](https://user-images.githubusercontent.com/56058382/215527918-52f6e97a-a611-4003-bd91-a62035b66d82.png)  
 
-
-
 ## Configurations
 > [Configuration for Project 1](https://github.com/kjhopp/SEC-440/blob/main/Project1Configuration.txt)
 
 ## Reflection & Troubleshooting
 
-## Sources
-Put sources here
 
+## Sources
+> [VRRP](https://docs.vyos.io/en/latest/configuration/highavailability/index.html)  
+> [Password Reset for CentOS](https://www.tecmint.com/reset-forgotten-root-password-in-centos-7-rhel-7/)
+> [2FA for CentOS 7](https://www.digitalocean.com/community/tutorials/how-to-set-up-multi-factor-authentication-for-ssh-on-centos-7)
+> [My SEC-350 GitHub](https://github.com/kjhopp/sec-350)
 
