@@ -65,8 +65,17 @@
 
 ## Configuring xubuntu-wan and xubuntu-lan
 
-## 2FA
-
+## 2FA for SSH into web01
+> `sudo yum install google-authenticator`  
+> `sudo google-authenticator`  
+ - use secret key on google authenticator app to set up with your phone  
+ - answer yes to all questions  
+ - allow openssh to use mfa  
+> `sudo nano /etc/pam.d/sshd_config`  
+* Add this to the bottom of the file  
+> `auth required pam_authenticator.so nullok` 
+> Comment out `ChallengeResponseAuthentication no` and uncomment `ChallengeResponseAuthentication yes`
+> `systemctl restart sshd.service`
 
 ## Setting Up VRRP
 * Group Policy -- Have vyos1 be the master and vyos2 to be the backup -- to do  this the priority needs to be higher on vyos1 than vyos2  
@@ -100,7 +109,7 @@
 > `set high-availability vrrp group B peer-address 10.0.17.82`  
 > `set high-availability vrrp group B priority 25`  
 > `set high-availability vrrp group B address 10.0.17.112/24`  
-> `set high-availability vrrp group B vrid 101`  
+> `set high-availability vrrp group B vrid 100`  
 
 **vyos2**  
 
@@ -110,6 +119,12 @@
 > `set high-availability vrrp group B priority 25`  
 > `set high-availability vrrp group B address 10.0.17.112/24`  
 > `set high-availability vrrp group B vrid 101`  
+
+**the command `run show vrrp` will show the current settings**  
+![image](https://user-images.githubusercontent.com/56058382/215527816-17a10c5e-9dc9-454e-b2fe-9ce4aa5b8c16.png)  
+![image](https://user-images.githubusercontent.com/56058382/215527918-52f6e97a-a611-4003-bd91-a62035b66d82.png)  
+
+
 
 ## Configurations
 > [Configuration for Project 1](https://github.com/kjhopp/SEC-440/blob/main/Project1Configuration.txt)
