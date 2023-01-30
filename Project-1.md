@@ -57,11 +57,22 @@
 * Change root password with: `passwd root`
 * Then we need to relabel the SELinux context: `touch /.autorelabel`
 * Reboot: `touch /.autorelabel`
+* Make sure to disable firewall -- `systemctl stop firewalld`
 
 ## Port Forwarding on vyos for web01 HTTP
-
+To enable port forwarding use the following commands on vyos1 and vyos2:  
+`set nat destination rule 10 description 'http wan to web01'`  
+`set nat destination rule 10 destination port 80`  
+`set nat destination rule 10 inbound-interface eth0`  
+`set nat destination rule 10 protocol tcp`  
+`set nat destination rule 10 translation address 10.0.5.100`  
 
 ## SSH Port Forwarding on Web01
+set nat destination rule 20 description 'ssh wan to web01`
+set nat destination rule 20 destination port 22
+set nat destination rule 20 inbound-interface eth0
+set nat destination rule 20 protocol tcp
+set nat destination rule 20 translation address 10.0.5.100
 
 ## Configuring xubuntu-wan and xubuntu-lan
 
@@ -71,11 +82,12 @@
  - use secret key on google authenticator app to set up with your phone  
  - answer yes to all questions  
  - allow openssh to use mfa  
-> `sudo nano /etc/pam.d/sshd_config`  
+> `sudo nano /etc/pam.d/sshd`  
 * Add this to the bottom of the file  
-> `auth required pam_authenticator.so nullok` 
-> Comment out `ChallengeResponseAuthentication no` and uncomment `ChallengeResponseAuthentication yes`
-> `systemctl restart sshd.service`
+> `auth required pam_authenticator.so`  
+> `sudo nano /etc/ssh/sshd_config`  
+> Comment out `ChallengeResponseAuthentication no` and uncomment `ChallengeResponseAuthentication yes`  
+> `systemctl restart sshd.service`  
 
 ## Setting Up VRRP
 * Group Policy -- Have vyos1 be the master and vyos2 to be the backup -- to do  this the priority needs to be higher on vyos1 than vyos2  
