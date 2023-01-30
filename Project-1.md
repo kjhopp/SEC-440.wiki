@@ -62,18 +62,18 @@
 
 ## Port Forwarding on vyos for web01 HTTP
 To enable port forwarding use the following commands on vyos1 and vyos2:  
-`set nat destination rule 10 description 'http wan to web01'`  
-`set nat destination rule 10 destination port 80`  
-`set nat destination rule 10 inbound-interface eth0`  
-`set nat destination rule 10 protocol tcp`  
-`set nat destination rule 10 translation address 10.0.5.100`  
+> `set nat destination rule 10 description 'http wan to web01'`  
+> `set nat destination rule 10 destination port 80`  
+> `set nat destination rule 10 inbound-interface eth0`  
+> `set nat destination rule 10 protocol tcp`  
+> `set nat destination rule 10 translation address 10.0.5.100`  
 
 ## SSH Port Forwarding on Web01
-set nat destination rule 20 description 'ssh wan to web01`
-set nat destination rule 20 destination port 22
-set nat destination rule 20 inbound-interface eth0
-set nat destination rule 20 protocol tcp
-set nat destination rule 20 translation address 10.0.5.100
+> `set nat destination rule 20 description 'ssh wan to web01`  
+> `set nat destination rule 20 destination port 22`  
+> `set nat destination rule 20 inbound-interface eth0`  
+> `set nat destination rule 20 protocol tcp`  
+> `set nat destination rule 20 translation address 10.0.5.100`  
 
 ## 2FA for SSH into web01
 > `sudo yum install google-authenticator`  
