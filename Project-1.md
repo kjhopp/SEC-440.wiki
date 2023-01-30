@@ -142,7 +142,7 @@ set nat destination rule 20 translation address 10.0.5.100
 
 ## Sources
 > [VRRP](https://docs.vyos.io/en/latest/configuration/highavailability/index.html)  
-> [Password Reset for CentOS](https://www.tecmint.com/reset-forgotten-root-password-in-centos-7-rhel-7/)
-> [2FA for CentOS 7](https://www.digitalocean.com/community/tutorials/how-to-set-up-multi-factor-authentication-for-ssh-on-centos-7)
-> [My SEC-350 GitHub](https://github.com/kjhopp/sec-350)
+> [Password Reset for CentOS](https://www.tecmint.com/reset-forgotten-root-password-in-centos-7-rhel-7/)  
+> [2FA for CentOS 7](https://www.digitalocean.com/community/tutorials/how-to-set-up-multi-factor-authentication-for-ssh-on-centos-7)  
+> [My SEC-350 GitHub](https://github.com/kjhopp/sec-350)  
 
