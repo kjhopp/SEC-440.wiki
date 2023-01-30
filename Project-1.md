@@ -9,7 +9,8 @@
 > **eth0 WAN** -- 10.0.17.82/24  
 > **eth1 LAN** -- 10.0.5.3/24
 ### web01
-> **LAN** -- 10.0.5.100/24  
+> **LAN** -- 10.0.5.100/24 
+> **WAN Virtual IP** -- 10.0.17.112 
 ### xubuntu-wan
 > **WAN** -- 10.0.17.52  
 ## xubuntu-lan
@@ -138,7 +139,7 @@ set nat destination rule 20 translation address 10.0.5.100
 > [Configuration for Project 1](https://github.com/kjhopp/SEC-440/blob/main/Project1Configuration.txt)
 
 ## Reflection & Troubleshooting
-
+> This lab was a good refresh from SEC-350 with some new things added on. My main issue normally has to do with vyos and ensuring I am not forgetting any configuration or assigning the wrong IP by accident to ethernet 1 as I did on vyos2 which caused many network issues. This also caused an issue with my VRRP configuration. That typo caused every other issue I had mainly looking up troubleshooting and referring to my SEC-350 GitHub for instructions on how to do things. I felt that this lab helped me get back into the headspace for the rest of the semester and I am ready to learn more and build off of this base setup. 
 
 ## Sources
 > [VRRP](https://docs.vyos.io/en/latest/configuration/highavailability/index.html)  
