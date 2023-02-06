@@ -11,6 +11,6 @@
 - Any ha specific modifications to web01, web02 (if you choose to do so)
 
 ## Sources
-- [Apache Web Server](https://www.digitalocean.com/community/tutorials/how-to-install-the-apache-web-server-on-centos-7)
-- [Keepalived](https://tecadmin.net/setup-ip-failover-on-ubuntu-with-keepalived/)
-- [Haproxy on Ubuntu](https://upcloud.com/resources/tutorials/haproxy-load-balancer-ubuntu)
+[Apache Web Server](https://www.digitalocean.com/community/tutorials/how-to-install-the-apache-web-server-on-centos-7)  
+[Keepalived](https://tecadmin.net/setup-ip-failover-on-ubuntu-with-keepalived/)  
+[Haproxy on Ubuntu](https://upcloud.com/resources/tutorials/haproxy-load-balancer-ubuntu)  
