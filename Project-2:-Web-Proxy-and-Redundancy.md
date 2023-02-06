@@ -5,3 +5,7 @@
 2. Set up OPT network -- opt to vrrp group C
 3. Set up ha1 and ha1 - virutal ip 10.0.6.10 - listen on port 8080
 4. keepalived on ha1 and ha2
+
+- vyos1 and 2 modifications to support ha.  Upload the configuration in git and link to it in your wiki
+- ha1 and ha2 proxy/load balancer and virtual ip configurations if used.  - Again upload your configs that support this and link to them from your wiki.
+- Any ha specific modifications to web01, web02 (if you choose to do so)
