@@ -58,6 +58,35 @@ Configure vyos2-katie:
 **[vyos1 and vyos2 configuration]()**
 
 ## Configure ha1-katie and ha2-katie
+**Set IPs with netplan**
+Edit the file: `/etc/netplan/00-installer-config.yaml`  
+ha1:  
+![image](https://user-images.githubusercontent.com/56058382/217150315-903b8756-75ff-40f0-a50a-b0142cd036c8.png)  
+ha2:  
+![image](https://user-images.githubusercontent.com/56058382/217150374-c885f0b0-ad3d-47b1-bb81-8417075ad739.png)   
+Apply changes with: `sudo netplan apply`  
+
+**HAProxy**
+Install HAProxy: `sudo apt install haproxy`  
+Edit the following file: `/etc/haproxy/haproxy.cfg`  
+ha1:  
+![image](https://user-images.githubusercontent.com/56058382/217152256-c6def855-9faa-4580-850c-5cff6c63f9c6.png)  
+ha2:  
+![image](https://user-images.githubusercontent.com/56058382/217152333-ea610eb0-e842-495a-89d3-2b7e8491ed59.png)  
+
+**Keepalived**
+Make sure everything is updated with `sudo apt-get update`  
+Install keepalived: `apt-get install keepalived`  
+Edit the file: `/etc/keepalived/keepalived.conf`  
+ha1:  
+![image](https://user-images.githubusercontent.com/56058382/217151130-6e8ac477-1f63-4180-abeb-77e13c002656.png)  
+ha2:   
+![image](https://user-images.githubusercontent.com/56058382/217151184-b9beda56-53b7-4d53-939b-e92e82bb8468.png)  
+Enable keepalived: `systemctl enable keepalived`  
+Start keepalived: `systemctl start keepalived` 
+
+**Add port forwarding**
+On vyos1-katie and vyos2-katie change the nat destination rule to this: `set nat destination rule 10 translation address 10.0.6.10`  
 
 ## Sources
 [Apache Web Server](https://www.digitalocean.com/community/tutorials/how-to-install-the-apache-web-server-on-centos-7)  
