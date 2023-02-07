@@ -1,5 +1,8 @@
 # Project 2: Web Proxy and Redundancy
 
+## Current Networking
+ADD THIS
+
 ## Project Plan
 1. Add Web02 -- 10.0.5.101 address
 2. Set up OPT network -- group C
