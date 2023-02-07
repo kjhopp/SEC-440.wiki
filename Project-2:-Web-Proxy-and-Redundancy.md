@@ -89,13 +89,13 @@ Start keepalived: `systemctl start keepalived`
 On vyos1-katie and vyos2-katie change the nat destination rule to this: `set nat destination rule 10 translation address 10.0.17.112`  
 
 ## Testing
-On xubuntu-wan, curl your vyos virtual IP address.  This should take you to the active web server via a fully redundant link.  
-Bring down the active router  
-Repeat the curl test  
-Bring down the active web server   
-Repeat the curl test  
-Bring down the active proxy server  
-Repeat the curl test  
+1. On xubuntu-wan, curl your vyos virtual IP address.  This should take you to the active web server via a fully redundant link.  
+2. Bring down the active router  
+3. Repeat the curl test  
+4. Bring down the active web server   
+5. Repeat the curl test  
+6. Bring down the active proxy server  
+7. Repeat the curl test  
 
 
 ## Configuration Files
