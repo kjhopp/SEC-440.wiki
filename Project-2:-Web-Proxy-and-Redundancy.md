@@ -1,7 +1,21 @@
 # Project 2: Web Proxy and Redundancy
 
 ## Current Networking
-ADD THIS
+ADD NEW
+
+### vyos1
+> **eth0 WAN** -- 10.0.17.22/24  
+> **eth1 LAN** -- 10.0.5.2/24
+### vyos2
+> **eth0 WAN** -- 10.0.17.82/24  
+> **eth1 LAN** -- 10.0.5.3/24
+### web01
+> **LAN** -- 10.0.5.100/24 
+> **WAN Virtual IP** -- 10.0.17.112 
+### xubuntu-wan
+> **WAN** -- 10.0.17.52  
+## xubuntu-lan
+> **LAN** -- 10.0.5.6
 
 ## Project Plan
 1. Add Web02 -- 10.0.5.101 address
