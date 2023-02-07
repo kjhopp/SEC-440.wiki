@@ -86,7 +86,7 @@ Enable keepalived: `systemctl enable keepalived`
 Start keepalived: `systemctl start keepalived` 
 
 **Add port forwarding**
-On vyos1-katie and vyos2-katie change the nat destination rule to this: `set nat destination rule 10 translation address 10.0.6.10`  
+On vyos1-katie and vyos2-katie change the nat destination rule to this: `set nat destination rule 10 translation address 10.0.17.112`  
 
 ## Sources
 [Apache Web Server](https://www.digitalocean.com/community/tutorials/how-to-install-the-apache-web-server-on-centos-7)  
