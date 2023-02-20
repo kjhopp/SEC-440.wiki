@@ -18,8 +18,10 @@ To run software enter the following command
 `sudo tiger`  
 
 Output should look like this:  
+![image](https://user-images.githubusercontent.com/56058382/220171697-d943bc3a-db13-46bb-a9c4-b06be9697bf1.png)  
 
-Output file /var/jkdl;jaf/ should look similar to this:
+Output file /var/log/tiger should look similar to this:  
+![image](https://user-images.githubusercontent.com/56058382/220172127-1830081b-17b3-4109-aafe-9deb310e7a09.png)  
 
 
 
