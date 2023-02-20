@@ -1,7 +1,6 @@
 # Project 2: Web Proxy and Redundancy
 
 ## Current Networking
-ADD NEW
 
 ### vyos1
 > **eth0 WAN** -- 10.0.17.22/24  
