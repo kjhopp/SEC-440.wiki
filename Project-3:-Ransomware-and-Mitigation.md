@@ -7,6 +7,9 @@
 
 ## Detection: Tiger
 > 
+(source)[https://www.makeuseof.com/best-tools-to-scan-linux-server-malware-and-security-flaws/]
 
 ## Backup: grsync
 >
+(source)[https://zoomadmin.com/HowToInstall/UbuntuPackage/grsync]
+
