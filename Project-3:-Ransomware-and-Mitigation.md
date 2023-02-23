@@ -80,3 +80,6 @@ Once downloaded it should look like this:
 
 [source](https://zoomadmin.com/HowToInstall/UbuntuPackage/grsync)
 
+## Reflection
+
+> This was a two week lab that caused our group a lot of headaches. I had decided to focus mainly on the mitigation. Jason had some trouble with his code and took a long time of troubleshooting but he figured out what the main issue was this week. For mitigation I spent a good chunk of my time trying to find the best open source detection software that was actual able to detect ransomware for Ubuntu. While there aren't too many of these software available that are available for Linux. I tested out about four different detection software before I decided on my final mitigation. I learned a lot about how ransomware works and it was great learning about the ins and outs of ransomware creation and prevention. It was a great learning experience seeing both sides of security there. 
