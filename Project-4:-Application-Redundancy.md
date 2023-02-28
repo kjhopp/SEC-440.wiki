@@ -26,5 +26,7 @@ Configure the correct IP addresses in /etc/netplan/00-installer...:
 ![image](https://user-images.githubusercontent.com/56058382/221933104-95f31040-0f08-4e41-b34c-7be1c914b731.png)  
 
 
-
+# Sources
+[MariaDB Clustering](https://cloudinfrastructureservices.co.uk/how-to-setup-mariadb-clustering-on-ubuntu-20-04/)  
+[Galera Configuration](https://adamtheautomator.com/proxysql/)
 
