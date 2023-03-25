@@ -30,3 +30,16 @@ Configure the correct IP addresses in /etc/netplan/00-installer...:
 [MariaDB Clustering](https://cloudinfrastructureservices.co.uk/how-to-setup-mariadb-clustering-on-ubuntu-20-04/)  
 [Galera Configuration](https://adamtheautomator.com/proxysql/)
 
+# Availability and Redundancy Security Reflection
+> With our current setup and this being a classroom setting it is difficult to create a perfectly secure network. These are some problems I see with our setup and some solutions that may fix these issues. 
+
+**Problem 1**: Using Google Authenticator for MFA. This happened to me -- I switched phones and forgot my Google Authenticator password for the account I was using and had issues logging in. 
+
+**Solution 1**: Having a multi-factor authentication is great for security purposes but I think that if this were to be used in a larger scale we should use a MFA that does not rely solely on personal devices. 
+
+Problem 2: Using vyos as our firewall with no other anti-virus or EDR solution on top of that. 
+
+Solution 2: 
+
+
+
