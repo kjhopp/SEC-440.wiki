@@ -37,9 +37,17 @@ Configure the correct IP addresses in /etc/netplan/00-installer...:
 
 **Solution 1**: Having a multi-factor authentication is great for security purposes but I think that if this were to be used in a larger scale we should use a MFA that does not rely solely on personal devices. 
 
-Problem 2: Using vyos as our firewall with no other anti-virus or EDR solution on top of that. 
+***
 
-Solution 2: 
+**Problem 2**: Using vyos as our firewall with no other anti-virus or EDR solution on top of that. 
+
+**Solution 2**: Put in place an EDR or Antivirus to protect against more potential threats. This can be Sophos, CrowdStrike or just a free antivirus like we researched and implemented for our Linux boxes. But having that insight with an EDR solution will help protect the system further. 
+
+***
+
+**Problem 3**: Using VRRP for our network to create virtual IP addresses. There is a VRRP Attack that is detailed [here](http://www.og150.com/assets/VRRP%20(Virtual%20Router%20Redundancy%20Protocol)%20Attack.pdf)
+
+**Solution 3**: One way to mitigate this si to use MD5 authentication for VRRP and make sure that the configuration file is encrypted as well. 
 
 
 
