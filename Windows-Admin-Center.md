@@ -5,4 +5,6 @@
 - Set IP under settings - change adapter options - right click ethernet - ipv4 properties - change IP, subnet, default gateway and dns server 
 
 **FS01**  
+- Had trouble joining the domain and having internet access -- looking into this
+
 **WKS1**  
