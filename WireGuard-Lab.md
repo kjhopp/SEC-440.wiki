@@ -15,7 +15,7 @@ This lab will illustrate how wireguard can be used to secure traffic across an u
 - Launch the instance and connect to xubuntu-lan using the following keys 
   - Key should not be wide open so use the following commands: `chmod 400 Desktop/labuser.pem` `ssh-i Desktop/labuser.pem ubuntu@[your address].amazonaws.com`
   
-** Wireguard VPN Installation and Configuration**  
+**Wireguard VPN Installation and Configuration**  
 - Install wireguard on aws ubuntu-peer and xubuntu-lan
   - `sudo apt-get update`
   - `sudo apt-get install wireguard`
