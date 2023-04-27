@@ -5,5 +5,5 @@
 ### [Ransomware and Mitigation](https://github.com/kjhopp/SEC-440/wiki/Ransomware-and-Mitigation)
 ### [Application Redundancy](https://github.com/kjhopp/SEC-440/wiki/Application-Redundancy)
 ### [WireGuard Lab](https://github.com/kjhopp/SEC-440/wiki/WireGuard-Lab)
-### [Federated Identity]()
+### [Federated Identity](https://github.com/kjhopp/SEC-440/wiki/Federated-Identity)
 ### [Windows Admin Center](https://github.com/kjhopp/SEC-440/wiki/Windows-Admin-Center)
